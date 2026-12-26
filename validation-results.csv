@@ -1,0 +1,10 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input: 24 practice rows,rows=24 rejected=0 date_warnings=24,rows=24 rejected=0 date_warnings=24,PASS,"python3 run.py, case T01; see output/run-log.txt"
+T02,Missing or empty input: blank status,missing status; value left blank,missing status; value left blank,PASS,"python3 run.py, case T02; see output/run-log.txt"
+T03,Constraint violation: viewer starts review,rejected: transition not permitted; status=pending,rejected: transition not permitted; status=pending,PASS,"python3 run.py, case T03; see output/run-log.txt"
+T04,"Full path: submit, review, close",allowed; status=closed,allowed; status=closed,PASS,"python3 run.py, case T04; see output/run-log.txt"
+T05,Candidate withdraws another candidate's application,rejected: candidate does not own application; status=pending,rejected: candidate does not own application; status=pending,PASS,"python3 run.py, case T05; see output/run-log.txt"
+T06,Reopen a closed application,rejected: transition not permitted; status=closed,rejected: transition not permitted; status=closed,PASS,"python3 run.py, case T06; see output/run-log.txt"
+T07,Stale request: status already changed,rejected: stale or unknown application; status=open,rejected: stale or unknown application; status=open,PASS,"python3 run.py, case T07; see output/run-log.txt"
+T08,Direct status update bypasses events,rejected: change status through application_events,rejected: change status through application_events,PASS,"python3 run.py, case T08; see output/run-log.txt"
+T09,Empty file (no rows),0 results,0 results,PASS,"python3 run.py, case T09; see output/run-log.txt"

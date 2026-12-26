@@ -1,0 +1,9 @@
+T01 PASS | rows=24 rejected=0 date_warnings=24
+T02 PASS | missing status; value left blank
+T03 PASS | rejected: transition not permitted; status=pending
+T04 PASS | allowed; status=closed
+T05 PASS | rejected: candidate does not own application; status=pending
+T06 PASS | rejected: transition not permitted; status=closed
+T07 PASS | rejected: stale or unknown application; status=open
+T08 PASS | rejected: change status through application_events
+T09 PASS | 0 results
